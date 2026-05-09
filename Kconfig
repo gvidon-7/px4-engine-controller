@@ -1,0 +1,5 @@
+menuconfig MODULES_ENGINE_CONTROLLER
+	bool "Engine Controller"
+	default n
+	---help---
+		Модуль управления гибридным ДВС.
